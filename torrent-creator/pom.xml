@@ -11,7 +11,7 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>torrent-cli</artifactId>
+    <artifactId>torrent-creator</artifactId>
     <name>Torrent CLI Application</name>
 
     <dependencies>
@@ -47,9 +47,6 @@
                 <configuration>
                     <source>21</source>
                     <target>21</target>
-                    <excludes>
-                        <exclude>org/wormsink/**</exclude>
-                    </excludes>
                 </configuration>
             </plugin>
 
@@ -68,7 +65,7 @@
                             <finalName>torrent-creator-1.0.0-fatjar</finalName>
                             <transformers>
                                 <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
-                                    <mainClass>org.torrent.cli.TorrentCreator</mainClass>
+                                    <mainClass>org.torrent.creator.TorrentCreator</mainClass>
                                 </transformer>
                             </transformers>
                             <filters>
